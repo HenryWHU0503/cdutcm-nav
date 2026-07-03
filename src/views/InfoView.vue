@@ -22,6 +22,18 @@
       </p>
     </div>
     <nav>
+      <h3><i class="fa-solid fa-rotate"></i> 更新时间：2026.07.03</h3>
+    </nav>
+    <div class="card">
+      <p>
+          关于2026-2027-1（秋季）学期体育课选课的通知
+          <br>（一）：2025级学生选课时间为7月3日13:00-7月8日14:00。
+          <br>（二）：2024级学生选课时间为7月3日17:00-7月8日14:00。
+      </p>
+      <a href="https://zyd.cdutcm.edu.cn/jwc/jwgg/content_141867" target="_blank">教务处通知原文</a>
+      <a href="https://jwweb.cdutcm.edu.cn/" target="_blank">教务处官网</a>
+    </div>
+    <nav>
       <h3><i class="fa-solid fa-rotate"></i> 更新时间：2026.06.26</h3>
     </nav>
     <div class="card">
