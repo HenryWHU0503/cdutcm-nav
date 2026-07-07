@@ -73,8 +73,6 @@ navList[0] = [{
   ]
 }, {
   name: "成中医周边", icon: "fa-solid fa-circle-nodes", item: [
-    { text: "这个点了会报错", desc: "成中医校园频道", link: "https://pd.qq.com/s/1145141919810/" },//311xl977l?b=9
-    { text: "成中医校园论坛", desc: "啥都可以问", link: "https://pd.qq.com/s/9o8eewkub?b=9/" },
     { text: "成中医微信使用指南", desc: "绑定后才方便使用", link: "https://zyd.cdutcm.edu.cn/xxyjyjszx/yhzn1/cjwtjd1/content_90666/" },
     { text: "访客进校登记", link: "http://bwc1.cdutcm.edu.cn/wechat/visitor/appointment_list_anon.xhtml" },
     { text: "毕业生就业平台", desc: "", link: "https://m.bysjy.com.cn/index" },
