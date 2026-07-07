@@ -196,4 +196,11 @@ navList[2] = [{
     { text: "基尔健康医学院", link: "https://zyd.cdutcm.edu.cn/keele/" },
     { text: "现代中药产业学院", link: "https://cdutcm.edu.cn/xdzycyxy/" },
   ]
+}, {
+  name: "招生情况2025", icon: "fa-solid fa-clipborad-check", item: [
+    { text: "文件有点大，可能要加载一会", link: "" },
+    { text: "四川省内招生计划", link: "https://public.henry.city/nav/sichuan.pdf" },
+    { text: "重庆市招生计划", link: "https://public.henry.city/nav/chongqing.pdf" },
+    { text: "其他省份招生计划", link: "https://public.henry.city/nav/rest.pdf" },
+  ]
 }]
