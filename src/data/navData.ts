@@ -40,7 +40,7 @@ navList[0] = [{
     { text: "正版软件", icon: "fa-solid fa-cubes", link: "http://ms.cdutcm.edu.cn/" },
     { text: "实验室综合管理平台", desc: "实验室借用", icon: "fa-solid fa-flask", link: "http://210.41.222.139/Wap2/Login" },
     { text: "成中医学工网", icon: "fa-solid fa-briefcase", link: "https://zyd.cdutcm.edu.cn/xgb2023" },
-    { text: "本学期校历查看", icon: "fa-solid fa-calendar-days", link: "https://zyd.cdutcm.edu.cn/jwc/jsbszn/content_114063/" },
+    { text: "本学期校历查看", icon: "fa-solid fa-calendar-days", link: "https://zyd.cdutcm.edu.cn/jwc/jsbszn/content_141961/" },
   ]
 }, {
   name: "成中医生活", icon: "fa-solid fa-school", item: [
