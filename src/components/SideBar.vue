@@ -37,15 +37,7 @@
     </div>
 
     <div class="sidebar-section">
-      <div class="sidebar-title">快捷操作</div>
-      <a class="sidebar-item" @click="dialog.showMsg('功能开发中')">
-        <i class="fa-solid fa-plus"></i>
-        <span>（开发中）</span>
-      </a>
-      <a class="sidebar-item" @click="dialog.showMsg('功能开发中')">
-        <i class="fa-solid fa-star"></i>
-        <span>（开发中）</span>
-      </a>
+      <div class="sidebar-title">更多</div>
       <a class="sidebar-item" href="https://github.com/xupt-wiki/xupt-nav" target="_blank">
         <i class="fa-brands fa-github"></i>
         <span>源代码获取</span>

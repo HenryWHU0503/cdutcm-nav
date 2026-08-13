@@ -43,7 +43,9 @@ navList[0] = [{
     { text: "本学期校历查看", icon: "fa-solid fa-calendar-days", link: "https://zyd.cdutcm.edu.cn/jwc/jsbszn/content_141961/" },
   ]
 }, {
-  name: "成中医生活", icon: "fa-solid fa-school", item: [
+  name: "成中医生活", icon: "fa-solid fa-school", 
+  desc: "涵盖90%以上的常用服务",
+  item: [
     { text: "成中医E聚落", desc: "手机上必须用微信打开", icon: "fa-solid fa-street-view", link: "https://one.cdutcm.edu.cn/" },
     { text: "菜鸟驿站", desc: "淘宝取快递", icon: "iconfont icon-taobao", link: "https://pages-fast.m.taobao.com/wow/z/uniapp/1100194/last-mile-fe/m-end-school/home" },//iconfont icon-taobao
     { text: "一卡通", desc: "微信打开", icon: "fa-solid fa-sack-dollar", link: "http://www.mjmic.cn/YKT/Page/CS.aspx" },
@@ -54,6 +56,7 @@ navList[0] = [{
     { text: "保卫处", icon: "fa-solid fa-person-military-pointing", link: "http://bwc1.cdutcm.edu.cn/auth_server/login" },
     { text: "温江校医院", desc: "微信打开，可用大学生医保", icon: "fa-solid fa-hospital-user", link: "https://wjmzb.cddmi.cn/H5/#" },
     { text: "志愿四川", desc: "微信打开，报名志愿活动", icon: "fa-solid fa-hand-holding-heart", link: "https://zysc.scyol.com/fzysc/" },
+    { text: "趣智校园", desc: "洗澡、热水都要用", icon: "fa-solid fa-bath", js: `dialog.showMsg('趣智校园')` }
   ]
 }, {
   name: "考试/补习/比赛", icon: "fa-solid fa-pen-ruler", item: [
@@ -104,10 +107,10 @@ navList[1] = [{
   item: [
     { text: "豆包", desc: "字节", link: "https://www.doubao.com/chat/" },
     { text: "DeepSeek", link: "https://chat.deepseek.com/" },
-    { text: "Kimi.ai", desc: "月之暗面", link: "https://kimi.com/" },
+    { text: "Kimi", desc: "月之暗面", link: "https://kimi.com/" },
     { text: "秘塔", desc: "搜索 学术", link: "https://metaso.cn/" },
     { text: "元宝", desc: "腾讯", link: "https://yuanbao.tencent.com/" },
-    { text: "SCNet", desc: "DeepSeek", link: "https://chat.scnet.cn/ui/chatbot/" },
+    { text: "SCNet", desc: "超算互联网", link: "https://chat.scnet.cn/ui/chatbot/" },
     { text: "纳米AI", desc: "360(聚合)", link: "https://bot.n.cn/" },
     { text: "通义", desc: "阿里", link: "https://qianwen.com/" },
     { text: "文心一言", desc: "百度", link: "https://yiyan.baidu.com/" },
@@ -118,8 +121,9 @@ navList[1] = [{
     { text: "ChatGPT", desc: "OpenAI", link: "https://chatgpt.com/" },
     { text: "Gemini", desc: "Google", link: "https://gemini.google.com/" },
     { text: "Copilot", desc: "Microsoft", link: "https://copilot.microsoft.com/" },
-    { text: "Poe", desc: "Quora", link: "https://poe.com/" },
     { text: "Perplexity", link: "https://www.perplexity.ai/" },
+    { text: "Trae中国版", link: "https://trae.cn/" },
+    { text: "Trae国际版", link: "https://trae.ai/" },
   ]
 }, {
   name: "校友推荐", icon: "fa-solid fa-inbox",
@@ -167,10 +171,10 @@ navList[1] = [{
   item: [
     { text: "小胡的个人网站", desc: "导航站修改者，智医小弟", icon: "fa-solid fa-circle-user", link: "https://henry.city/" },
     { text: "纸鹿的个人网站", desc: "导航站原作者，西邮大佬", link: "https://zhilu.site/" },
-    { text: "小胡的公众号", desc: "微信搜“小胡同学的记事本”", icon: "fa-solid fa-people-line", link: "" },
+    { text: "小胡的公众号", desc: "微信搜“小胡同学的记事本”", icon: "fa-solid fa-people-line", js: `dialog.showMsg('小胡的公众号')` },
     { text: "CO导航", desc: "本站Fork来源", link: "https://cooo.site/" },
   ]
-},]
+},] 
 
 navList[2] = [{
   name: "了解各学院（引用官网排序）", icon: "fa-solid fa-signs-post", item: [
@@ -197,7 +201,7 @@ navList[2] = [{
     { text: "现代中药产业学院", link: "https://cdutcm.edu.cn/xdzycyxy/" },
   ]
 }, {
-  name: "招生情况2025", icon: "fa-solid fa-clipborad-check", item: [
+  name: "招生情况2025", icon: "fa-solid fa-file", item: [
     { text: "文件有点大，可能要加载一会", link: "" },
     { text: "四川省内招生计划", link: "https://public.henry.city/nav/sichuan.pdf" },
     { text: "重庆市招生计划", link: "https://public.henry.city/nav/chongqing.pdf" },

@@ -19,6 +19,7 @@
   background: var(--bg1);
   width: 90vw;
   min-height: 100vh;
+  overflow-x: clip;
   color: var(--text1);
   line-height: 1.4;
   font-family: "Inter", "Noto Sans SC", system-ui, sans-serif;
@@ -155,9 +156,28 @@ footer {
   column-count: 2;
 }
 
+.tricol {
+  column-gap: 1rem;
+  column-count: 3;
+}
+
+.logo {
+  max-width: 25%;
+  vertical-align: middle;
+}
+
 @media(max-width: 720px) {
   .bicol {
     column-count: 1;
+  }
+
+  .tricol {
+    column-count: 1;
+  }
+
+  .logo {
+    max-width: 48%;
+    vertical-align: middle;
   }
 
   nav.between,
@@ -216,8 +236,15 @@ footer {
 }
 
 @media(min-width: 768px) {
+  body > * {
+    margin: 0;
+  }
+
   .layout-container {
     flex-direction: row;
+    /* 跳出 :root 的居中 90vw 容器，撑满整个视口宽度，使侧边栏贴到页面最左侧 */
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
   }
 
   .sidebar {
@@ -284,6 +311,7 @@ footer {
 
   .main-content {
     width: calc(100% - 200px);
+    padding: 1rem 1.5rem;
   }
 }
 

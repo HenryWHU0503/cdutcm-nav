@@ -1,6 +1,6 @@
 <template>
   <nav class="between top-nav">
-    <h2><img src="../CDUTCM_logo_school2.png" alt="cdutcm-logo" style="vertical-align: middle; width: 30%;">  工具导航</h2>
+    <h2><img src="../CDUTCM_LOGO.svg" alt="cdutcm-logo" class="logo">  工具导航</h2>
     <div class="between" id="timer">
       <p>{{ timerText }}</p>
       <p>{{ timerProgress }}</p>
@@ -37,7 +37,7 @@ function updateTimer() {
     timerEnd = new Date(0)
     timerStart = new Date(0)
     const list = ($: (t: string, s: string, e: string) => void) => {
-      $('', '25-09-08 00:00', '26-01-20 00:00')
+      $('', '26-08-29 00:00', '26-01-14 00:00')
       $('考试', '26-01-04 00:00', '26-01-20 00:00')
       $('寒假', '26-01-20 00:00', '26-02-28 00:00')
       $('', '26-03-02 00:00', '26-07-13 00:00')

@@ -6,7 +6,7 @@
     <nav>
       <h3><i class="fa-solid fa-grip"></i> 发现更多</h3>
     </nav>
-    <div class="bicol navlist">
+    <div class="tricol navlist">
       <NavCard v-for="(group, idx) in navList[1]" :key="idx" :group="group" />
     </div>
   </div>
