@@ -2,7 +2,7 @@
   <footer class="between">
     <div>
       <p><i class="fa-regular fa-copyright"></i> 2024-2026 小胡 <mark>GPL-3.0 许可证</mark></p>
-      <p><i class="fa-solid fa-rotate"></i> 上次更新: 2026.05.22</p>
+      <p><i class="fa-solid fa-rotate"></i> 上次更新: 2026.09.14</p>
       <p>
         <a href="https://beian.miit.gov.cn/" target="_blank">
           <i class="fa-solid fa-address-card"></i> 渝ICP备2024036203号-1
