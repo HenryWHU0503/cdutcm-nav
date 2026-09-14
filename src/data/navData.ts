@@ -26,7 +26,7 @@ navList[0] = [{
     { text: "蓝桥云课", icon: "iconfont icon-lanqiao", link: "https://www.lanqiao.cn/" },
     { text: "PTA", icon: "fa-solid fa-laptop-code", link: "https://pintia.cn/problem-sets/active" },
     { text: "希冀", icon: "fa-solid fa-infinity", link: "https://course.educg.net/" },
-    { text: "雨课堂", icon: "fa-solid fa-book-open-reader", link: "https://zyd.cdutcm.edu.cn/xxyjyjszx/yhzn1/cjwtjd1/content_90666/" },
+    { text: "雨课堂", icon: "fa-solid fa-book-open-reader", link: "https://www.yuketang.cn/web" },
     { text: "掌上金课", desc: "成中医自研，微信打开", icon: "fa-solid fa-book-medical", link: "https://yjyzsjk.cdutcm.edu.cn/zsjkm/Account/"},
   ]
 }, {
