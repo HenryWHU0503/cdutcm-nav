@@ -8,7 +8,7 @@
           <i class="fa-solid fa-address-card"></i> 渝ICP备2024036203号-1
         </a>
       </p>
-      <p>网站架构：<i class="fa-brands fa-vuejs"></i> Vue.js、<i class="fa-brands fa-square-js"></i> Vanilia JS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;数据统计：<i class="fa-brands fa-cloudflare"></i> CloudFlare Web Analytics</p>
+      <p>网站架构：<i class="fa-brands fa-vuejs"></i> Vue.js、<i class="fa-brands fa-square-js"></i> Vanilia JS<br>数据统计：<i class="fa-brands fa-cloudflare"></i> CloudFlare Web Analytics</p>
     </div>
     <div>
       <p>联系<b><a href="mailto:i@henry.city">i@henry.city</a></b>可<strong>添加链接</strong>。</p>
