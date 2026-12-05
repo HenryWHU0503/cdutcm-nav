@@ -14,15 +14,15 @@
       </div>
     </div>
     <nav>
-      <h3><i class="fa-solid fa-calendar-week"></i> 更新日期：2026.09.09</h3>
+      <h3><i class="fa-solid fa-calendar-week"></i> 更新日期：2026.12.05</h3>
     </nav>
     <div class="card">
+      <h4>四六级笔试准考证已开放打印</h4>
       <p>
-          2026年下半年大学英语四六级考试报名即将开始，四川省考生报名时间为9月20日12点---9月28日17点，口试时间为11月21日-22日，笔试时间为12月12日。
-      <br>具体时间安排
-      <br>①2027届本科、研究生毕业生和2025级硕博士研究生，报名开放时间为：9月20日12:00
-      <br>②其他年级考生，报名开放时间为9月22日14:00
-      <br>③已通过（≥425分）的考生再次报考的报名开放时间为：9月26日13:00-28日17:00
+        已报名的同学可到<a href="https://cet-bm.neea.edu.cn/" target="_blank" rel="noopener noreferrer">全国大学英语四、六级考试报名网</a>打印准考证。
+        <br>笔试时间：12月12日（周六），四级 09:00–11:20，六级 15:00–17:25（北京时间）。
+        <br>温江和十二桥校区都设有考场，出发前请核对本人准考证上的校区和考场。
+        <br>相关公告：<a href="https://www.sceea.cn/Html/202609/Newsdetail_4960.html" target="_blank" rel="noopener noreferrer">四川省教育考试院</a>、<a href="https://zyd.cdutcm.edu.cn/jwc/jwgg/content_146117" target="_blank" rel="noopener noreferrer">学校教务处</a>。
       </p>
     </div>
   </div>
