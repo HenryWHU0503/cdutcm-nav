@@ -88,6 +88,40 @@ onUnmounted(() => {
   color: var(--ac1);
 }
 
+@media (min-width: 768px) {
+  .top-nav {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: clamp(0.75rem, 2vw, 2rem);
+  }
+
+  .top-nav > h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-width: 0;
+    font-size: clamp(1rem, 1.7vw, 1.5rem);
+    white-space: nowrap;
+  }
+
+  .top-nav > h2 .logo {
+    flex: 0 1 auto;
+    width: clamp(8rem, 18vw, 20rem);
+    min-width: 0;
+    max-width: 100%;
+    height: auto;
+  }
+
+  #timer {
+    justify-self: end;
+    flex-wrap: nowrap;
+    gap: clamp(0.5rem, 1.5vw, 1.6rem);
+    font-size: clamp(0.8rem, 1.2vw, 1rem);
+    white-space: nowrap;
+  }
+}
+
 #timer > .progress {
   position: absolute;
   bottom: 0;
