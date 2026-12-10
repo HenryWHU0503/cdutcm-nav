@@ -5,7 +5,14 @@
       <TopNav />
       <IntroNav />
       <RouterView v-slot="{ Component, route }">
-        <Transition name="page" mode="out-in">
+        <Transition
+          :css="false"
+          mode="out-in"
+          @enter="enterPage"
+          @leave="leavePage"
+          @enter-cancelled="cancelPageAnimation"
+          @leave-cancelled="cancelPageAnimation"
+        >
           <div v-if="Component" :key="route.path" class="page-content">
             <component :is="Component" />
           </div>
@@ -25,49 +32,52 @@ import IntroNav from './components/IntroNav.vue'
 import AppFooter from './components/AppFooter.vue'
 import BottomNav from './components/BottomNav.vue'
 import DialogBox from './components/DialogBox.vue'
+
+const pageAnimations = new WeakMap<Element, Animation>()
+
+function cancelPageAnimation(element: Element) {
+  pageAnimations.get(element)?.cancel()
+  pageAnimations.delete(element)
+}
+
+function animatePage(
+  element: Element,
+  keyframes: Keyframe[],
+  duration: number,
+  easing: string,
+  done: () => void,
+) {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !element.animate) {
+    done()
+    return
+  }
+
+  cancelPageAnimation(element)
+  const animation = element.animate(keyframes, { duration, easing, fill: 'both' })
+  pageAnimations.set(element, animation)
+  animation.onfinish = () => {
+    if (pageAnimations.get(element) !== animation) return
+    pageAnimations.delete(element)
+    done()
+    animation.cancel()
+  }
+}
+
+function enterPage(element: Element, done: () => void) {
+  const desktop = window.matchMedia('(min-width: 768px)').matches
+  animatePage(
+    element,
+    [
+      { opacity: 0, transform: `translateY(${desktop ? 18 : 8}px)` },
+      { opacity: 1, transform: 'translateY(0)' },
+    ],
+    desktop ? 340 : 240,
+    'cubic-bezier(0.2, 0.65, 0.3, 1)',
+    done,
+  )
+}
+
+function leavePage(element: Element, done: () => void) {
+  animatePage(element, [{ opacity: 1 }, { opacity: 0 }], 120, 'ease-in', done)
+}
 </script>
-
-<style scoped>
-.page-content {
-  --page-enter-duration: 240ms;
-  --page-enter-offset: 8px;
-}
-
-@media (min-width: 768px) {
-  .page-content {
-    --page-enter-duration: 340ms;
-    --page-enter-offset: 18px;
-  }
-}
-
-.page-content.page-enter-active {
-  transition: opacity var(--page-enter-duration) ease-out,
-    transform var(--page-enter-duration) cubic-bezier(0.2, 0.65, 0.3, 1);
-}
-
-.page-content.page-leave-active {
-  transition: opacity 120ms ease-in;
-}
-
-.page-content.page-enter-from {
-  opacity: 0;
-  transform: translateY(var(--page-enter-offset));
-}
-
-.page-content.page-leave-to {
-  opacity: 0;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .page-content.page-enter-active,
-  .page-content.page-leave-active {
-    transition: none;
-  }
-
-  .page-content.page-enter-from,
-  .page-content.page-leave-to {
-    opacity: 1;
-    transform: none;
-  }
-}
-</style>
