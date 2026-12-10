@@ -6,7 +6,9 @@
       <IntroNav />
       <RouterView v-slot="{ Component, route }">
         <Transition name="page" mode="out-in">
-          <component :is="Component" :key="route.path" />
+          <div v-if="Component" :key="route.path" class="page-content">
+            <component :is="Component" />
+          </div>
         </Transition>
       </RouterView>
       <AppFooter />
@@ -26,31 +28,44 @@ import DialogBox from './components/DialogBox.vue'
 </script>
 
 <style scoped>
-.page-enter-active {
-  transition: opacity 180ms ease-out, transform 180ms ease-out;
+.page-content {
+  --page-enter-duration: 240ms;
+  --page-enter-offset: 8px;
 }
 
-.page-leave-active {
-  transition: opacity 90ms ease-in;
+@media (min-width: 768px) {
+  .page-content {
+    --page-enter-duration: 340ms;
+    --page-enter-offset: 18px;
+  }
 }
 
-.page-enter-from {
+.page-content.page-enter-active {
+  transition: opacity var(--page-enter-duration) ease-out,
+    transform var(--page-enter-duration) cubic-bezier(0.2, 0.65, 0.3, 1);
+}
+
+.page-content.page-leave-active {
+  transition: opacity 120ms ease-in;
+}
+
+.page-content.page-enter-from {
   opacity: 0;
-  transform: translateY(6px);
+  transform: translateY(var(--page-enter-offset));
 }
 
-.page-leave-to {
+.page-content.page-leave-to {
   opacity: 0;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .page-enter-active,
-  .page-leave-active {
+  .page-content.page-enter-active,
+  .page-content.page-leave-active {
     transition: none;
   }
 
-  .page-enter-from,
-  .page-leave-to {
+  .page-content.page-enter-from,
+  .page-content.page-leave-to {
     opacity: 1;
     transform: none;
   }

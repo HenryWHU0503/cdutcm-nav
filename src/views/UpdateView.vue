@@ -2,12 +2,15 @@
   <div class="nav-section active">
     <div style="margin: 15px"></div>
     <nav>
-      <h3><i class="fa-solid fa-circle-info"></i> 页面切换优化 <mark>最新</mark></h3>
+      <h3><i class="fa-solid fa-circle-info"></i> v1.0.1 <mark>最新</mark></h3>
     </nav>
     <div class="navlist">
       <div class="card">
         <h4><i class="fa-solid fa-rotate"></i> 更新时间：2026.12.10</h4>
-        <p>新增页面切换动画：旧内容淡出，新内容轻轻上移并淡入，导航栏保持不动。系统开启「减少动态效果」时会跳过动画。</p>
+        <p>
+          1. 优化页面切换动画，电脑端更明显：旧内容淡出，新内容轻轻上移并淡入，导航栏保持不动。开启「减少动态效果」时会跳过动画。
+          <br>2. 顶部日期和学期周数统一按北京时间计算，每周一零点进入下一周。
+        </p>
       </div>
     </div>
     <nav>
