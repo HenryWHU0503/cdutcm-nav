@@ -4,6 +4,9 @@ import UpdateView from '../views/UpdateView.vue'
 
 const router = createRouter({
   history: createWebHashHistory(),
+  scrollBehavior(_to, _from, savedPosition) {
+    return savedPosition ?? { top: 0, left: 0 }
+  },
   routes: [
     {
       path: '/',
