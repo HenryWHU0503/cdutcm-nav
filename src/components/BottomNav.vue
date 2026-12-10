@@ -17,14 +17,6 @@
       <span>更新日志</span>
     </router-link>
     <router-link
-      to="/learn"
-      class="nav-item"
-      :class="{ active: route.path === '/learn' }"
-    >
-      <i class="fa-solid fa-book"></i>
-      <span>了解成中医</span>
-    </router-link>
-    <router-link
         to="/info"
         class="nav-item"
         :class="{ active: route.path === '/info' }"

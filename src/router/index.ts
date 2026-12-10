@@ -21,12 +21,6 @@ const router = createRouter({
       meta: { section: 1 }
     },
     {
-      path: '/learn',
-      name: 'learn',
-      component: () => import('../views/LearnView.vue'),
-      meta: { section: 2 }
-    },
-    {
       path: '/info',
       name: 'info',
       component: () => import('../views/InfoView.vue'),
