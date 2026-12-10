@@ -56,10 +56,17 @@ function updateTimer() {
   }
 
   const passed = Math.ceil((now.getTime() - timerStart.getTime()) / 86400000)
-  const week = Math.ceil(timerStart.getDay() / 7 + (now.getTime() - timerStart.getTime()) / 604800000)
+  // 将北京时间的日历日期映射到 UTC，避免受访问设备时区影响。
+  const chinaOffsetMs = 8 * 60 * 60 * 1000
+  const dayMs = 24 * 60 * 60 * 1000
+  const chinaStart = new Date(timerStart.getTime() + chinaOffsetMs)
+  const chinaNow = new Date(now.getTime() + chinaOffsetMs)
+  const dayDiff = Math.floor(chinaNow.getTime() / dayMs) - Math.floor(chinaStart.getTime() / dayMs)
+  const daysSinceMonday = (chinaStart.getUTCDay() + 6) % 7
+  const week = Math.floor((dayDiff + daysSinceMonday) / 7) + 1
   const progress = ((now.getTime() - timerStart.getTime()) / (timerEnd.getTime() - timerStart.getTime())) * 100
 
-  timerText.value = `${now.getMonth() + 1}.${now.getDate()} ${timerTitle.value}第${week}周 (周日为起始)`
+  timerText.value = `${chinaNow.getUTCMonth() + 1}.${chinaNow.getUTCDate()} ${timerTitle.value}第${week}周 (周一为起始)`
   timerProgress.value = `第${passed}/${all}天 ${progress.toFixed(0)}%`
   progressWidth.value = progress
 }
