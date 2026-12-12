@@ -14,18 +14,29 @@
       </div>
     </div>
     <nav>
-      <h3><i class="fa-solid fa-calendar-week"></i> 更新日期：2026.12.10</h3>
+      <h3><i class="fa-solid fa-calendar-week"></i> 更新日期：2026.12.12</h3>
     </nav>
     <div class="card">
-      <h4>四六级笔试准考证已开放打印</h4>
+      <h4>12 月 18–20 日温江校区 A、B、C 教学楼封闭</h4>
       <p>
-        已报名的同学可到<a href="https://cet-bm.neea.edu.cn/" target="_blank" rel="noopener noreferrer">全国大学英语四、六级考试报名网</a>打印准考证。
-        <br>笔试时间：12月12日（周六），四级 09:00–11:20，六级 15:00–17:25（北京时间）。
-        <br><b>考场：</b>四级仅在温江校区；六级在温江和十二桥两校区。请核对准考证上的校区和考场。
-        <br><b>听力试音：</b>12月11日（周五）09:00–17:00，两校区均为 FM 104.3 MHz。
-        <br><b>教学楼封闭：</b>12月11日（周五）21:30 至 12月12日（周六）18:00，温江 A–E 教学楼、十二桥一教和二教不对非考试人员开放。
-        <br>相关公告：<a href="https://www.sceea.cn/Html/202609/Newsdetail_4960.html" target="_blank" rel="noopener noreferrer">四川省教育考试院</a>、<a href="https://zyd.cdutcm.edu.cn/jwc/jwgg/content_146423" target="_blank" rel="noopener noreferrer">学校笔试通知</a>、<a href="https://zyd.cdutcm.edu.cn/jwc/jwgg/content_146456" target="_blank" rel="noopener noreferrer">教学楼封闭公告</a>。
+        因全国硕士研究生招生考试，<b>12 月 18 日（周五）至 20 日（周日）</b>，温江校区明德楼（A 教）、明理楼（B 教）、明智楼（C 教）全天封闭。
+        <br>其他教学楼不受影响。涉及课程请以任课老师通知为准。
+        <br><a href="https://zyd.cdutcm.edu.cn/jwc/jwgg/content_146457" target="_blank" rel="noopener noreferrer">查看教务处封楼通知</a>
       </p>
     </div>
+    <details class="card">
+      <summary>往期通知：2026 年 12 月四六级笔试（已结束）</summary>
+      <div class="card">
+        <h4>2026 年 12 月 12 日四六级笔试通知（已结束）</h4>
+        <p>
+          已报名的同学可到<a href="https://cet-bm.neea.edu.cn/" target="_blank" rel="noopener noreferrer">全国大学英语四、六级考试报名网</a>打印准考证。
+          <br>笔试时间：12月12日（周六），四级 09:00–11:20，六级 15:00–17:25（北京时间）。
+          <br><b>考场：</b>四级仅在温江校区；六级在温江和十二桥两校区。请核对准考证上的校区和考场。
+          <br><b>听力试音：</b>12月11日（周五）09:00–17:00，两校区均为 FM 104.3 MHz。
+          <br><b>教学楼封闭：</b>12月11日（周五）21:30 至 12月12日（周六）18:00，温江 A–E 教学楼、十二桥一教和二教不对非考试人员开放。
+          <br>相关公告：<a href="https://www.sceea.cn/Html/202609/Newsdetail_4960.html" target="_blank" rel="noopener noreferrer">四川省教育考试院</a>、<a href="https://zyd.cdutcm.edu.cn/jwc/jwgg/content_146423" target="_blank" rel="noopener noreferrer">学校笔试通知</a>、<a href="https://zyd.cdutcm.edu.cn/jwc/jwgg/content_146456" target="_blank" rel="noopener noreferrer">教学楼封闭公告</a>。
+        </p>
+      </div>
+    </details>
   </div>
 </template>
