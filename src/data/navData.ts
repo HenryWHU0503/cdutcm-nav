@@ -24,8 +24,6 @@ navList[0] = [{
     { text: "云班课", icon: "fa-solid fa-cloud", link: "https://www.mosoteach.cn/web/" },
     { text: "学堂在线", icon: "fa-solid fa-school-circle-check", link: "https://www.xuetangx.com/my-courses/current" },
     { text: "蓝桥云课", icon: "iconfont icon-lanqiao", link: "https://www.lanqiao.cn/" },
-    { text: "PTA", icon: "fa-solid fa-laptop-code", link: "https://pintia.cn/problem-sets/active" },
-    { text: "希冀", icon: "fa-solid fa-infinity", link: "https://course.educg.net/" },
     { text: "雨课堂", icon: "fa-solid fa-book-open-reader", link: "https://www.yuketang.cn/web" },
     { text: "掌上金课", desc: "成中医自研，微信打开", icon: "fa-solid fa-book-medical", link: "https://yjyzsjk.cdutcm.edu.cn/zsjkm/Account/"},
   ]
@@ -60,8 +58,6 @@ navList[0] = [{
   ]
 }, {
   name: "考试/补习/比赛", icon: "fa-solid fa-pen-ruler", item: [
-    { text: "试卷打印", desc: "打印店资源", icon: "fa-solid fa-print", js: "dialog.showMsg(this.textContent)" },
-    { text: "名来的网课", desc: "期末保命复习视频", icon: "fa-solid fa-hard-drive", link: "https://drive.mzdyl.xyz/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99" },
     { text: "安娜的档案", desc: "世界最大互联网图书馆", icon: "fa-solid fa-book-atlas", link: "https://zh.annas-archive.org/" },
     { text: "Z Library", desc: "免费电子书下载", icon: "fa-solid fa-book-atlas", link: "https://zh.z-library.sk/" },
     { text: "学信档案", icon: "fa-solid fa-address-card", link: "https://my.chsi.com.cn/archive/index.action" },
