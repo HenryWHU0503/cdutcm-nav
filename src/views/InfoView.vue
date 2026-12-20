@@ -14,6 +14,18 @@
       </div>
     </div>
     <nav>
+      <h3><i class="fa-solid fa-calendar-week"></i> 更新日期：2026.12.20</h3>
+    </nav>
+    <div class="card">
+      <h4>2027 年春季限选课补选</h4>
+      <p>
+        <b>截止时间：12 月 22 日（周二）09:00（北京时间）。</b>仅补选，不退选，逾期不再受理。
+        <br>电脑端登录<a href="https://jwweb.cdutcm.edu.cn/" target="_blank" rel="noopener noreferrer">教务系统</a>，进入「报名服务 → 个人选课 → 限选课报名」。
+        <br>补选后在「上课任务」核对结果；有分组的课程还需在「课程分组」中选组。
+        <br><a href="https://zyd.cdutcm.edu.cn/jwc/jwgg/content_146626" target="_blank" rel="noopener noreferrer">查看教务处补选通知</a>
+      </p>
+    </div>
+    <nav>
       <h3><i class="fa-solid fa-calendar-week"></i> 更新日期：2026.12.12</h3>
     </nav>
     <div class="card">
