@@ -13,29 +13,28 @@
         </p>
       </div>
     </div>
-    <nav>
-      <h3><i class="fa-solid fa-calendar-week"></i> 更新日期：2026.12.20</h3>
-    </nav>
-    <div class="card">
-      <h4>2027 年春季限选课补选</h4>
-      <p>
-        <b>截止时间：12 月 22 日（周二）09:00（北京时间）。</b>仅补选，不退选，逾期不再受理。
-        <br>电脑端登录<a href="https://jwweb.cdutcm.edu.cn/" target="_blank" rel="noopener noreferrer">教务系统</a>，进入「报名服务 → 个人选课 → 限选课报名」。
-        <br>补选后在「上课任务」核对结果；有分组的课程还需在「课程分组」中选组。
-        <br><a href="https://zyd.cdutcm.edu.cn/jwc/jwgg/content_146626" target="_blank" rel="noopener noreferrer">查看教务处补选通知</a>
-      </p>
-    </div>
-    <nav>
-      <h3><i class="fa-solid fa-calendar-week"></i> 更新日期：2026.12.12</h3>
-    </nav>
-    <div class="card">
-      <h4>12 月 18–20 日温江校区 A、B、C 教学楼封闭</h4>
-      <p>
-        因全国硕士研究生招生考试，<b>12 月 18 日（周五）至 20 日（周日）</b>，温江校区明德楼（A 教）、明理楼（B 教）、明智楼（C 教）全天封闭。
-        <br>其他教学楼不受影响。涉及课程请以任课老师通知为准。
-        <br><a href="https://zyd.cdutcm.edu.cn/jwc/jwgg/content_146457" target="_blank" rel="noopener noreferrer">查看教务处封楼通知</a>
-      </p>
-    </div>
+    <details class="card">
+      <summary>往期通知：2027 年春季限选课补选（已结束）</summary>
+      <div class="card">
+        <p>
+          发布于 2026.12.20。
+          <br>补选已于 12 月 22 日（周二）09:00（北京时间）结束，逾期不再受理。
+          <br>原通知提醒：补选后在「上课任务」核对结果；有分组的课程需在「课程分组」中选组。
+          <br><a href="https://zyd.cdutcm.edu.cn/jwc/jwgg/content_146626" target="_blank" rel="noopener noreferrer">查看教务处补选通知</a>
+        </p>
+      </div>
+    </details>
+    <details class="card">
+      <summary>往期通知：12 月 18–20 日温江校区 A、B、C 教学楼封闭（已结束）</summary>
+      <div class="card">
+        <p>
+          发布于 2026.12.12。
+          <br>因全国硕士研究生招生考试，<b>12 月 18 日（周五）至 20 日（周日）</b>，温江校区明德楼（A 教）、明理楼（B 教）、明智楼（C 教）全天封闭。
+          <br>其他教学楼不受影响。涉及课程请以任课老师通知为准。
+          <br><a href="https://zyd.cdutcm.edu.cn/jwc/jwgg/content_146457" target="_blank" rel="noopener noreferrer">查看教务处封楼通知</a>
+        </p>
+      </div>
+    </details>
     <details class="card">
       <summary>往期通知：2026 年 12 月四六级笔试（已结束）</summary>
       <div class="card">
