@@ -13,6 +13,18 @@
         </p>
       </div>
     </div>
+    <nav>
+      <h3><i class="fa-solid fa-calendar-week"></i> 更新日期：2026.12.24</h3>
+    </nav>
+    <div class="card">
+      <h4>2027 年上半年全国计算机等级考试（NCRE）报名提醒</h4>
+      <p>
+        2027 年上半年全国计算机等级考试报名即将开始。
+        <br><b>报名时间：2026 年 12 月 28 日 09:00 至 2027 年 1 月 13 日 24:00（北京时间）。</b>
+        <br>有意报考的同学请提前阅读教务处发布的报名通知，了解报考要求及报名流程，并在规定时间内完成报名。
+        <br><a href="https://zyd.cdutcm.edu.cn/jwc/jwgg/content_146710" target="_blank" rel="noopener noreferrer">查看教务处报名通知（全文）</a>
+      </p>
+    </div>
     <details class="card">
       <summary>往期通知：2027 年春季限选课补选（已结束）</summary>
       <div class="card">
