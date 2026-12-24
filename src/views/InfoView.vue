@@ -17,6 +17,16 @@
       <h3><i class="fa-solid fa-calendar-week"></i> 更新日期：2026.12.24</h3>
     </nav>
     <div class="card">
+      <h4>下学期教材选订：1 月 4 日 24:00 前在教务系统选订</h4>
+      <p>
+        2026-2027 学年第二学期教材选订正在进行。
+        <br><b>请在 2027 年 1 月 4 日（周一）24:00 前，登录<a href="https://jwweb.cdutcm.edu.cn/" target="_blank" rel="noopener noreferrer">教务系统</a>选订下学期教材。</b>
+        <br>逾期未订，视为不通过教务系统征订教材。本次征订仅限下学期开课课程的教材。
+        <br>操作流程可在教务系统「通知公告」—「系统操作说明下载」中查看；有问题可咨询教务处杨老师，电话 028-61800075。
+        <br><a href="https://zyd.cdutcm.edu.cn/jwc/jwgg/content_146102" target="_blank" rel="noopener noreferrer">查看教务处教材选订通知（2026 年 11 月 23 日发布）</a>
+      </p>
+    </div>
+    <div class="card">
       <h4>2027 年上半年全国计算机等级考试（NCRE）报名提醒</h4>
       <p>
         2027 年上半年全国计算机等级考试报名即将开始。
