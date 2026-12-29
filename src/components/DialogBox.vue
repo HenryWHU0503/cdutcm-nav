@@ -43,6 +43,17 @@ const dialog = useDialogStore()
   display: none;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  #dialog:not(.hidden) > .bgWrapper { animation: dialog-fade .25s ease-out both; }
+  #dialog:not(.hidden) > .card { animation: dialog-pop .38s cubic-bezier(.34, 1.4, .64, 1) both; }
+}
+
+@keyframes dialog-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes dialog-pop {
+  from { opacity: 0; transform: translateY(16px) scale(.96); }
+  to { opacity: 1; transform: none; }
+}
+
 #dialog > .card {
   margin: 1rem;
   width: 80vw;

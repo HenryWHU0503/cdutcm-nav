@@ -29,12 +29,12 @@ import DialogBox from './components/DialogBox.vue'
 /* The route renders immediately; the animation never controls its visibility. */
 @media (prefers-reduced-motion: no-preference) {
   .page-content {
-    animation: page-reveal 240ms ease-out;
+    animation: page-reveal 380ms cubic-bezier(.22, 1, .36, 1);
   }
 }
 
 @keyframes page-reveal {
-  from { opacity: 0.65; }
-  to { opacity: 1; }
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
 }
 </style>

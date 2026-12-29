@@ -57,7 +57,7 @@ body > * {
 
 a {
   display: inline-block;
-  transition: all .2s, color .1s;
+  transition: transform .35s var(--ease-spring), background-color .2s var(--ease-out), color .15s var(--ease-out), box-shadow .3s var(--ease-out);
   cursor: pointer;
   margin: -.1em -.25em;
   border-radius: .5em;
@@ -188,7 +188,8 @@ footer {
 }
 
 .card {
-  transition: all .5s;
+  position: relative;
+  transition: box-shadow .45s var(--ease-out), border-color .3s var(--ease-out), transform .45s var(--ease-spring);
   margin: 0 0 1rem;
   border: 1px solid var(--line);
   border-radius: 1rem;
@@ -282,7 +283,7 @@ footer {
     border-radius: 0.5rem;
     color: var(--text2);
     cursor: pointer;
-    transition: all 0.2s;
+    transition: background-color .25s var(--ease-out), color .2s var(--ease-out), transform .3s var(--ease-spring);
     font-size: 0.9rem;
     text-decoration: none;
   }
@@ -343,7 +344,7 @@ footer {
     padding: 0.5rem 1rem;
     color: var(--text3);
     cursor: pointer;
-    transition: all 0.2s;
+    transition: color .2s var(--ease-out), transform .3s var(--ease-spring);
     font-size: 0.7rem;
     min-width: 60px;
     text-decoration: none;
@@ -383,4 +384,69 @@ footer {
 
 .intro-nav {
   margin-bottom: 1rem;
+}
+
+/* ===== 动效层（2026-12-29，借鉴 UI 动效参考：Bézier Easing 缓动 / Motion 弹簧 / Magic UI 扫光 / Animate UI 按压反馈） ===== */
+:root {
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+  --ease-in-out: cubic-bezier(.65, 0, .35, 1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* 卡片错峰入场 */
+  .page-content .card {
+    animation: card-rise .55s var(--ease-out) both;
+  }
+  .page-content .card:nth-of-type(2) { animation-delay: .05s; }
+  .page-content .card:nth-of-type(3) { animation-delay: .1s; }
+  .page-content .card:nth-of-type(4) { animation-delay: .15s; }
+  .page-content .card:nth-of-type(5) { animation-delay: .2s; }
+  .page-content .card:nth-of-type(6) { animation-delay: .25s; }
+  .page-content .card:nth-of-type(n+7) { animation-delay: .3s; }
+
+  @keyframes card-rise {
+    from { opacity: 0; transform: translateY(14px) scale(.99); }
+    to { opacity: 1; transform: none; }
+  }
+
+  /* 卡片悬停：轻微上浮 + Magic UI 式扫光 */
+  .card:hover { transform: translateY(-2px); }
+  .card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: linear-gradient(115deg, transparent 30%, var(--ac3) 48%, transparent 62%);
+    transform: translateX(-120%);
+    transition: transform .8s var(--ease-in-out);
+    pointer-events: none;
+  }
+  .card:hover::after { transform: translateX(120%); }
+
+  /* 链接按压反馈（Animate UI 式） */
+  a:active { transform: scale(.96); transition-duration: .08s; }
+  .sidebar-item:active, .nav-item:active { transform: scale(.95); }
+
+  /* 侧边栏/底栏图标微动 */
+  .sidebar-item i, .nav-item i { transition: transform .35s var(--ease-spring); }
+  .sidebar-item:hover i, .nav-item:hover i, .nav-item.active i { transform: translateY(-1px) scale(1.12); }
+  .sidebar-item.active i { transform: scale(1.1); }
+
+  /* 往期通知展开：箭头旋转 + 内容淡入 */
+  details.card > summary { cursor: pointer; list-style: none; }
+  details.card > summary::-webkit-details-marker { display: none; }
+  details.card > summary::before {
+    content: '›';
+    display: inline-block;
+    margin-right: .4em;
+    color: var(--ac1);
+    font-weight: 700;
+    transition: transform .3s var(--ease-spring);
+  }
+  details.card[open] > summary::before { transform: rotate(90deg); }
+  details.card[open] > *:not(summary) { animation: card-rise .4s var(--ease-out) both; }
+
+  /* 计时进度条平滑推进 */
+  #timer > .progress { transition: width 1s var(--ease-in-out); }
 }
