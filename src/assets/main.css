@@ -196,6 +196,7 @@ footer {
   background: var(--bg2);
   height: 100%;
   overflow: clip;
+  break-inside: avoid;
 }
 
 .card:hover {
