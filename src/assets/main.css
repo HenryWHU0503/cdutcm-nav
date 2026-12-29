@@ -397,30 +397,30 @@ footer {
 @media (prefers-reduced-motion: no-preference) {
   /* 卡片错峰入场 */
   .page-content .card {
-    animation: card-rise .55s var(--ease-out) both;
+    animation: card-rise .75s var(--ease-out) backwards;
   }
-  .page-content .card:nth-of-type(2) { animation-delay: .05s; }
-  .page-content .card:nth-of-type(3) { animation-delay: .1s; }
-  .page-content .card:nth-of-type(4) { animation-delay: .15s; }
-  .page-content .card:nth-of-type(5) { animation-delay: .2s; }
-  .page-content .card:nth-of-type(6) { animation-delay: .25s; }
-  .page-content .card:nth-of-type(n+7) { animation-delay: .3s; }
+  .page-content .card:nth-of-type(2) { animation-delay: .08s; }
+  .page-content .card:nth-of-type(3) { animation-delay: .16s; }
+  .page-content .card:nth-of-type(4) { animation-delay: .24s; }
+  .page-content .card:nth-of-type(5) { animation-delay: .32s; }
+  .page-content .card:nth-of-type(6) { animation-delay: .4s; }
+  .page-content .card:nth-of-type(n+7) { animation-delay: .48s; }
 
   @keyframes card-rise {
-    from { opacity: 0; transform: translateY(14px) scale(.99); }
+    from { opacity: 0; transform: translateY(28px) scale(.96); }
     to { opacity: 1; transform: none; }
   }
 
   /* 卡片悬停：轻微上浮 + Magic UI 式扫光 */
-  .card:hover { transform: translateY(-2px); }
+  .card:hover { transform: translateY(-5px); }
   .card::after {
     content: '';
     position: absolute;
     inset: 0;
     border-radius: inherit;
-    background: linear-gradient(115deg, transparent 30%, var(--ac3) 48%, transparent 62%);
+    background: linear-gradient(115deg, transparent 32%, var(--ac2) 50%, transparent 68%);
     transform: translateX(-120%);
-    transition: transform .8s var(--ease-in-out);
+    transition: transform .9s var(--ease-in-out);
     pointer-events: none;
   }
   .card:hover::after { transform: translateX(120%); }
@@ -446,7 +446,7 @@ footer {
     transition: transform .3s var(--ease-spring);
   }
   details.card[open] > summary::before { transform: rotate(90deg); }
-  details.card[open] > *:not(summary) { animation: card-rise .4s var(--ease-out) both; }
+  details.card[open] > *:not(summary) { animation: card-rise .5s var(--ease-out) backwards; }
 
   /* 计时进度条平滑推进 */
   #timer > .progress { transition: width 1s var(--ease-in-out); }
