@@ -195,7 +195,7 @@ footer {
   border-radius: 1rem;
   background: var(--bg2);
   height: 100%;
-  overflow: auto;
+  overflow: clip;
 }
 
 .card:hover {
