@@ -14,7 +14,7 @@
       </div>
     </div>
     <nav>
-      <h3><i class="fa-solid fa-calendar-week"></i> 更新日期：2026.12.24</h3>
+      <h3><i class="fa-solid fa-calendar-week"></i> 更新日期：2026.12.30</h3>
     </nav>
     <div class="card">
       <h4>下学期体育课分项目选课：12 月 31 日 14:00 截止</h4>
@@ -37,6 +37,16 @@
         <br>逾期未订，视为不通过教务系统征订教材。本次征订仅限下学期开课课程的教材。
         <br>操作流程可在教务系统「通知公告」—「系统操作说明下载」中查看；有问题可咨询教务处杨老师，电话 028-61800075。
         <br><a href="https://zyd.cdutcm.edu.cn/jwc/jwgg/content_146102" target="_blank" rel="noopener noreferrer">查看教务处教材选订通知（2026 年 11 月 23 日发布）</a>
+      </p>
+    </div>
+    <div class="card">
+      <h4>本学期期末考试：2027 年 1 月 7 日–12 日</h4>
+      <p>
+        2026 年秋季学期期末考试定于 <b>2027 年 1 月 7 日（周四）至 1 月 12 日（周二）</b>进行，具体科目安排以学院/任课老师通知为准。
+        <br>「四史」线上学习及考试须在 <b>2027 年 1 月 3 日（周日）24:00 前</b>完成。
+        <br>注意：过程成绩不合格者不得参加期末考核；跨年级、跨专业选课导致考试时间冲突的同学，请按规定办理缓考。
+        <br>成绩复核时间为 <b>2027 年 1 月 20 日 09:00 至 1 月 22 日 17:00</b>，对成绩有疑问的同学请在该时段内申请复核。
+        <br><a href="https://zyd.cdutcm.edu.cn/jwc/jwgg/content_146759" target="_blank" rel="noopener noreferrer">查看教务处期末考试通知（2026 年 12 月 28 日发布）</a>
       </p>
     </div>
     <div class="card">
